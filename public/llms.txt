@@ -1,0 +1,28 @@
+# Neuronix Solutions
+
+> AI integration studio. We add production-grade AI to the software you already run — in your cloud, under your brand, without disrupting live users.
+
+## What we do
+- AI integration into existing products (in-product assistants, copilots)
+- AI agents & workflow automation (with human approval)
+- RAG & private knowledge assistants over your own data
+- ChatGPT & Claude connectors
+- Legacy modernization & cloud, deployed in your own cloud account
+- AI strategy & audit
+
+## How we work
+Assess → Integrate → Scale → Care. We ship to production, not pilots. No rip-and-replace.
+
+## Pricing (fixed-price sprints, USD)
+- Blueprint Sprint — $3,000 / 2 weeks (planning & roadmap)
+- Launch Sprint — $6,000 / 3 weeks (one production AI capability)
+- AI Audit — $3,000 / 2 weeks (health check of existing AI)
+- AI Care — $900/month per capability (ongoing support)
+
+## Offices
+- Lahore, Pakistan: 25-26 Iqbal Block Commercial, Bahria Town
+- Dubai, UAE: 202 Kazam Building, Hor Al Anz East, PO Box 444695
+
+## Contact
+- Email: bilalafzal@neuronixsolutions.com
+- Web: https://neuronixsolutions.com

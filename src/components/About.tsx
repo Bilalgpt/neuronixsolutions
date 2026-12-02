@@ -78,7 +78,7 @@ export default function About() {
               <div className="team-edu-item">
                 <span className="team-edu-degree">MSc Computer Simulation</span>
                 <span className="team-edu-school">
-                  Bergische Universität Wuppertal
+                  Bergische Universität Wuppertal, Germany
                 </span>
               </div>
             </div>

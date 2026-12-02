@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import RevealRoot from "@/components/RevealRoot";
+import StickyCTA from "@/components/StickyCTA";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -40,12 +42,14 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: "Neuronix Solutions",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Neuronix Solutions — Add AI to the software you already run" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Neuronix Solutions — AI Integration for Production Software",
     description:
       "Add production-grade AI to the software you already run — in your cloud, under your brand, without disrupting live users.",
+    images: ["/og.png"],
   },
   icons: {
     icon: [
@@ -61,7 +65,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body>{children}</body>
+      <body>
+        <a href="#main" className="skip-link">
+          Skip to content
+        </a>
+        {children}
+        <StickyCTA />
+        <RevealRoot />
+      </body>
     </html>
   );
 }

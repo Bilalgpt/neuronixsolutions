@@ -53,7 +53,7 @@ export default async function CaseStudyPage({
         </div>
       </header>
 
-      <main className="detail">
+      <main id="main" className="detail">
         <div className="container">
           <div className="detail-hero">
             <div className="detail-hero-copy">

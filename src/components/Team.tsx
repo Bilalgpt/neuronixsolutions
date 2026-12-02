@@ -26,7 +26,7 @@ const team: Member[] = [
     education: [
       {
         degree: "M.Sc Power Engineering",
-        school: "Technische Universität München",
+        school: "Technische Universität München, Germany",
       },
     ],
     skills: [
@@ -54,7 +54,7 @@ const team: Member[] = [
     education: [
       {
         degree: "M.Sc Computer Simulation in Science",
-        school: "University of Wuppertal",
+        school: "University of Wuppertal, Germany",
       },
     ],
     skills: [
@@ -82,7 +82,7 @@ const team: Member[] = [
     education: [
       {
         degree: "B.Sc Computer Engineering (Software Engineering)",
-        school: "Universität Duisburg–Essen",
+        school: "Universität Duisburg–Essen, Germany",
       },
     ],
     skills: [
@@ -110,7 +110,7 @@ const team: Member[] = [
     education: [
       {
         degree: "Dr. rer. nat., Experimental Particle Physics",
-        school: "Universität Siegen",
+        school: "Universität Siegen, Germany",
       },
     ],
     skills: [
@@ -138,7 +138,7 @@ const team: Member[] = [
     education: [
       {
         degree: "MBA",
-        school: "University of Central Punjab",
+        school: "University of Central Punjab, Pakistan",
       },
     ],
     skills: [
@@ -166,7 +166,7 @@ const team: Member[] = [
     education: [
       {
         degree: "B.Sc Computer Science",
-        school: "University of Central Punjab, Lahore",
+        school: "University of Central Punjab, Lahore, Pakistan",
       },
     ],
     skills: [
