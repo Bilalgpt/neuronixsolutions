@@ -16,6 +16,7 @@ type Status = "idle" | "sending" | "sent" | "error";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
+  const [hp, setHp] = useState(""); // honeypot — real users never fill this
   const [status, setStatus] = useState<Status>("idle");
 
   const update = (k: keyof typeof form) => (
@@ -34,6 +35,12 @@ export default function Contact() {
 
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    // Bot filled the hidden field — silently drop, show success.
+    if (hp) {
+      setStatus("sent");
+      return;
+    }
 
     if (!WEB3FORMS_ACCESS_KEY) {
       mailtoFallback();
@@ -121,6 +128,16 @@ export default function Contact() {
           </div>
         ) : (
           <form className="form" onSubmit={onSubmit}>
+            <input
+              type="text"
+              name="website"
+              className="hp-field"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              value={hp}
+              onChange={(e) => setHp(e.target.value)}
+            />
             <div className="field">
               <label htmlFor="name">Name</label>
               <input id="name" required value={form.name} onChange={update("name")} placeholder="Your name" />

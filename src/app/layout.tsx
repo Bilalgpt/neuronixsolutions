@@ -1,8 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import RevealRoot from "@/components/RevealRoot";
 import StickyCTA from "@/components/StickyCTA";
+import ChatWidget from "@/components/ChatWidget";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -51,11 +52,44 @@ export const metadata: Metadata = {
       "Add production-grade AI to the software you already run — in your cloud, under your brand, without disrupting live users.",
     images: ["/og.png"],
   },
+  manifest: "/site.webmanifest",
   icons: {
-    icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-    ],
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/apple-touch-icon.png" }],
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#05060f",
+};
+
+const orgJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Neuronix Solutions",
+  url: siteUrl,
+  logo: `${siteUrl}/icon-512.png`,
+  image: `${siteUrl}/og.png`,
+  description:
+    "AI integration studio. We add production-grade AI to the software you already run — in your cloud, under your brand.",
+  email: "bilalafzal@neuronixsolutions.com",
+  founder: { "@type": "Person", name: "Muhammad Bilal" },
+  address: [
+    {
+      "@type": "PostalAddress",
+      streetAddress: "25-26 Iqbal Block Commercial, Bahria Town",
+      addressLocality: "Lahore",
+      addressCountry: "PK",
+    },
+    {
+      "@type": "PostalAddress",
+      streetAddress: "202 Kazam Building, Hor Al Anz East",
+      addressLocality: "Dubai",
+      postalCode: "444695",
+      addressCountry: "AE",
+    },
+  ],
+  areaServed: "Worldwide",
 };
 
 export default function RootLayout({
@@ -71,7 +105,12 @@ export default function RootLayout({
         </a>
         {children}
         <StickyCTA />
+        <ChatWidget />
         <RevealRoot />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
       </body>
     </html>
   );
